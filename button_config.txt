@@ -1,0 +1,19 @@
+############################################################
+# Multiple lines may use the SAME joystick button.
+# All actions assigned to that button will run in order.
+#
+# CLICK: BUTTON <joystick number> CLICK <x> <y>
+# KEY:   BUTTON <joystick number> KEY <keyboard key>
+############################################################
+
+# Exit button: try both known exit locations
+BUTTON 8 CLICK 225 69
+BUTTON 8 CLICK 645 570
+
+BUTTON 11 KEY a
+BUTTON 7 KEY d
+BUTTON 6 KEY left
+BUTTON 5 KEY right
+BUTTON 9 CLICK 515 439
+BUTTON 10 CLICK 760 431
+
